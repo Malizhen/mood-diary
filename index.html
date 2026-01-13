@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心情日记</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>心情日记</h1>
+            <p class="subtitle">记录你的每一天</p>
+        </header>
+
+        <main>
+            <section class="mood-input">
+                <h2>今天心情如何？</h2>
+                <div class="mood-selector">
+                    <button class="mood-btn" data-mood="😊" data-label="开心">😊<span>开心</span></button>
+                    <button class="mood-btn" data-mood="😌" data-label="平静">😌<span>平静</span></button>
+                    <button class="mood-btn" data-mood="😢" data-label="难过">😢<span>难过</span></button>
+                    <button class="mood-btn" data-mood="😤" data-label="生气">😤<span>生气</span></button>
+                    <button class="mood-btn" data-mood="😰" data-label="焦虑">😰<span>焦虑</span></button>
+                    <button class="mood-btn" data-mood="🥳" data-label="兴奋">🥳<span>兴奋</span></button>
+                </div>
+
+                <div class="note-section">
+                    <textarea id="note-input" placeholder="写点什么吧...（可选）" rows="4"></textarea>
+                </div>
+
+                <button id="save-btn" class="save-btn" disabled>保存记录</button>
+            </section>
+
+            <section class="history">
+                <h2>历史记录</h2>
+                <div id="history-list" class="history-list">
+                    <!-- 历史记录将通过 JS 动态插入 -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>数据保存在本地浏览器中</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
